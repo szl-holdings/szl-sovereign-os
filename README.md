@@ -34,6 +34,10 @@ Retained source for the SZL operator-kernel hologram. One Python process. Five o
 
 **Not a rehost.** vLLM, LangGraph, Llama Guard, Mosaic, Lattice, Guidewire, QuantConnect, Zillow, Sigstore, Electricity Maps, and UDS are *cited leaders of a job*. SZL takes the job, not the code.
 
+## Scope and data boundary
+
+This repository retains source for provenance and historical reproducibility. Local tests and reproducibility do not establish a hosted runtime. `david-leads` uses public data, and `szl-real-estate` uses public PLUTO/ACS. Clinical scope is UNKNOWN: the excerpt does not establish that the repository is non-clinical or state a policy for patient data or PHI.
+
 ## What it contains
 
 | Surface | Honesty |
@@ -61,6 +65,15 @@ GitHub retains this source for provenance and historical reproducibility. Canoni
 Stdlib only, Python 3.11–3.13 (CI runs all three). `szl-os` is **not on PyPI**:
 no tag or release has been cut, and `publish-pypi.yml` only gates release
 readiness until one is. Work from a checkout:
+
+## What this is NOT
+
+- It is not a rehost of the cited leaders' code; SZL takes the job, not the code.
+- It is not a publication target for recreating the retired standalone Hugging Face Space, and it does not claim that Space is RUNNING or eligible for recreation.
+- `szl-os` is not on PyPI; no tag or release has been cut.
+- Tinkuy is not AGI, a trained model, or a publicly operational service.
+- Signing is a STRUCTURAL-ONLY hash, not a signature; killinchu actuation is SIMULATED; energy and real estate occupancy are UNAVAILABLE.
+- `szl-quant` is paper-only, and `szl-real-estate` is not an MLS.
 
 ```bash
 python -m pip install -e '.[test]'    # optional; the suite also runs from a bare checkout
