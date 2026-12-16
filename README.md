@@ -56,7 +56,7 @@ GitHub retains this source for provenance and historical reproducibility. Canoni
 
 - [a11oy](https://github.com/szl-holdings/a11oy) — inference
 - [killinchu](https://github.com/szl-holdings/killinchu) — defense (SIMULATED actuation)
-- [david-leads](https://github.com/szl-holdings/david-leads) — insurance, public data
+- david-leads (`szl-holdings/david-leads`, private repository; link removed) — insurance, public data
 - [szl-quant](https://github.com/szl-holdings/szl-quant) — paper-only
 - [szl-real-estate](https://github.com/szl-holdings/szl-real-estate) — public PLUTO/ACS, not an MLS
 
